@@ -30,8 +30,8 @@
 
 1.  **リポジトリのクローン**
     ```bash
-    git clone <repository-url>
-    cd tack
+    git clone https://github.com/nn10n10/japan-drive-rentcar-agent.git
+    cd japan-drive-rentcar-agent
     ```
 
 2.  **環境変数の設定**
